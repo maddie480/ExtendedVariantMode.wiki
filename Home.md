@@ -31,4 +31,4 @@ I get a _lot_ of suggestions and bug reports for Extended Variants. Here is a pa
 
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
 - **Inverse Light Sources**: would only have minimal impact on the game.
-- **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion. ~~And this sounds like pain to do.~~
+- **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
