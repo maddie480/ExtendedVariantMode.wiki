@@ -1,12 +1,15 @@
 # Extended Variant Mode tracking page
 
-I get a _lot_ of feedback for Extended Variants. Here is a page gathering everything I received. If you want to add something, do it on the bottom of the page or ping me (max480#4596) on Discord!
+I get a _lot_ of feedback for Extended Variants. Here is a page gathering everything I received. If you want to add something, ping me (max480#4596) on Discord!
 
 This mod currently has **27 variants** + **8 customization options**.
 
+("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
+
 ## Known Issues
 
-- It's highly probable the **Theo Crystals Everywhere variant can be cheated: you could leave the screen holding a jellyfish instead of Theo**. As upward transitions without Theo tend to crash the game, this is quite an issue.
+- **The Theo Crystals Everywhere variant can be cheated: you could leave the screen holding a jellyfish instead of Theo**. As upward transitions without Theo tend to crash the game, this is quite an issue. _Fixed on master_
+- **Enabled variants in the randomizer are not saved on Everest 1070+** (friendly reminder: latest stable is 1067). They reset to everything being enabled after a game restart. Variants enabled via the trigger are also not restored when you save & quit then reload, but this is less of an issue since almost no map uses the trigger anyway :thinking: 
 - **Seekers can spawn in seeker barriers**. If they do, they're stuck. It's stupid.
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
@@ -45,7 +48,3 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - **Modify Music**: just replace the music with any other you want from the game.
 - Input-related Troll Variants: **Kill player if they press 3 directions at once**, **Input lag** and **Mix Controls**... I just feel it's not worth messing with the input code.
 - **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
-
-## Add your ideas here!
-
-Since this is a wiki page, you can edit it if you want. I'd prefer you to add ideas here though :sweat_smile: 
