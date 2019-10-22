@@ -1,6 +1,8 @@
 # Extended Variant Mode tracking page
 
-I get a _lot_ of suggestions and bug reports for Extended Variants. Here is a page gathering everything I received. If you want to add something, do it on the bottom of the page or ping me (max480#4596) on Discord!
+I get a _lot_ of feedback for Extended Variants. Here is a page gathering everything I received. If you want to add something, do it on the bottom of the page or ping me (max480#4596) on Discord!
+
+This mod currently has **27 variants** + **8 customization options**.
 
 ## Known Issues
 
@@ -19,10 +21,12 @@ I get a _lot_ of suggestions and bug reports for Extended Variants. Here is a pa
 
 - **Make all berries behave like golden ones**: they won't collect until the end of the level, and will send you back to the beginning if you die.
 - **Bloom Level**: like Room Lighting except for bloom.
+- **Don't Refill Dash on Ground**: much like what happens in Core.
 
 ### Stuff that might be added
 
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
+- **Customize Refills**: make all refills add 2 dashes, or make them only refill dashes or stamina.
 - **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Integrate Super Hot Mod**: I still don't know if I should just make this a plug-in to the randomizer, or fully integrate the code into Extended Variants, since thefox was OK with that.
@@ -31,8 +35,17 @@ I get a _lot_ of suggestions and bug reports for Extended Variants. Here is a pa
 
 I'm not very motivated to do those at the moment, but please tell me if you want those to happen.
 
+- **Inverse Gravity** (aka "Flip Level" since this is the same if you combine it with Upside Down): this would be pain incarnate to do. I would have to tell the game to make Madeline walk on the ceiling, jump down, fall up, die if they fall off the screen by the top, etc. Plus, that would make quite a few levels unplayable. Might come out as a helper if I get bored enough to attempt it?
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
+- **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Inverse Light Sources**: make light source cast darkness instead. Would only have minimal impact on the game.
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
+- **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
 - **Falling Damage**: stun or kill the player if they fall from too high.
 - **Modify Music**: just replace the music with any other you want from the game.
+- Input-related Troll Variants: **Kill player if they press 3 directions at once**, **Input lag** and **Mix Controls**... I just feel it's not worth messing with the input code.
+- **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
+
+## Add your ideas here!
+
+Since this is a wiki page, you can edit it if you want. I'd prefer you to add ideas here though :sweat_smile: 
