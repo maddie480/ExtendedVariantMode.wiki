@@ -30,6 +30,7 @@ This mod currently has **27 variants** + **8 customization options**.
 - **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Integrate Super Hot Mod**: I still don't know if I should just make this a plug-in to the randomizer, or fully integrate the code into Extended Variants, since thefox was OK with that.
+- **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 
 ### Stuff that is unlikely to happen
 
@@ -37,7 +38,6 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 
 - **Inverse Gravity** (aka "Flip Level" since this is the same if you combine it with Upside Down): this would be pain incarnate to do. I would have to tell the game to make Madeline walk on the ceiling, jump down, fall up, die if they fall off the screen by the top, etc. Plus, that would make quite a few levels unplayable. Might come out as a helper if I get bored enough to attempt it?
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
-- **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Inverse Light Sources**: make light source cast darkness instead. Would only have minimal impact on the game.
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
 - **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
