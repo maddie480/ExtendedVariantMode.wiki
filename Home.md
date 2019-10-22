@@ -29,6 +29,10 @@ I get a _lot_ of suggestions and bug reports for Extended Variants. Here is a pa
 
 ### Stuff that is unlikely to happen
 
+I'm not very motivated to do those at the moment, but please tell me if you want those to happen.
+
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
-- **Inverse Light Sources**: would only have minimal impact on the game.
+- **Inverse Light Sources**: make light source cast darkness instead. Would only have minimal impact on the game.
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
+- **Falling Damage**: stun or kill the player if they fall from too high.
+- **Modify Music**: just replace the music with any other you want from the game.
