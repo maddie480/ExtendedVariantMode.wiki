@@ -38,7 +38,7 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 
 - **Inverse Gravity** (aka "Flip Level" since this is the same if you combine it with Upside Down): this would be pain incarnate to do. I would have to tell the game to make Madeline walk on the ceiling, jump down, fall up, die if they fall off the screen by the top, etc. Plus, that would make quite a few levels unplayable. Might come out as a helper if I get bored enough to attempt it?
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
-- **Inverse Light Sources**: make light source cast darkness instead. Would only have minimal impact on the game.
+- **Inverse Light Sources**: make light sources cast darkness instead. Would only have minimal impact on the game.
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
 - **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
 - **Falling Damage**: stun or kill the player if they fall from too high.
