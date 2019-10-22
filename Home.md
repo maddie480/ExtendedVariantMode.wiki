@@ -1,6 +1,6 @@
 # Extended Variant Mode tracking page
 
-I get a _lot_ of feedback for Extended Variants. Here is a page gathering everything I received. If you want to add something, ping me (max480#4596) on Discord!
+I received a _lot_ of ideas for Extended Variants. I also sometimes get ideas or find bugs myself. Here is a page gathering everything I got to work with right now. If you want to suggest something or found a bug, ping me (max480#4596) on Discord!
 
 This mod currently has **27 variants** + **8 customization options**.
 
