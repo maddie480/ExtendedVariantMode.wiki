@@ -9,7 +9,7 @@ This mod currently has **27 variants** + **8 customization options**.
 ## Known Issues
 
 - **The Theo Crystals Everywhere variant can be cheated: you could leave the screen holding a jellyfish instead of Theo**. As upward transitions without Theo tend to crash the game, this is quite an issue. _Fixed on master_
-- **Enabled variants in the randomizer are not saved on Everest 1070+** (friendly reminder: latest stable is 1067). They reset to everything being enabled after a game restart. Variants enabled via the trigger are also not restored when you save & quit then reload, but this is less of an issue since almost no map uses the trigger anyway :thinking: 
+- **The mod session sometimes gets reloaded (variants enabled via the trigger are restored) even if you start a new level.** Not much of an issue since almost no map uses the trigger anyway :thinking: _Fixed on master_
 - **Seekers can spawn in seeker barriers**. If they do, they're stuck. It's stupid.
 - Reportedly, **Badeline Boosts gives you 2 dashes even if you set Dash Count to less than 2**.
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
