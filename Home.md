@@ -8,10 +8,6 @@ This mod currently has **27 variants** + **8 customization options**.
 
 ## Known Issues
 
-- **The Theo Crystals Everywhere variant can be cheated: you could leave the screen holding a jellyfish instead of Theo**. As upward transitions without Theo tend to crash the game, this is quite an issue. _Fixed on master_
-- **The mod session sometimes gets reloaded (variants enabled via the trigger are restored) even if you start a new level.** Not much of an issue since almost no map uses the trigger anyway :thinking: _Fixed on master_
-- **Seekers can spawn in seeker barriers**. If they do, they're stuck. It's stupid.
-- **Badeline Boosts gives you 1 dash less that what you asked for if you set a higher-than-vanilla value**. That is, you'll get 3 dashes instead of 4 in Summit for example. _Fixed on master_
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 
