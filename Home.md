@@ -31,6 +31,8 @@ This mod currently has **27 variants** + **8 customization options**.
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Integrate Super Hot Mod**: I still don't know if I should just make this a plug-in to the randomizer, or fully integrate the code into Extended Variants, since thefox was OK with that.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
+- **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
+- **Press to Hold Item**: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
 
 ### Stuff that is unlikely to happen
 
