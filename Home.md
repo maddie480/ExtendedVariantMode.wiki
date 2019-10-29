@@ -19,7 +19,7 @@ This mod currently has **27 variants** + **8 customization options**.
 
 ### Stuff that should get added soon
 
-- **Make all berries behave like golden ones**: they won't collect until the end of the level, and will send you back to the beginning if you die.
+- **Make all berries behave like golden ones**: they won't collect until the end of the level, and will send you back to the **first strawberry you collected** if you die. _Implemented on master_
 - **Bloom Level**: like Room Lighting except for bloom.
 - **Don't Refill Dash on Ground**: much like what happens in Core.
 
