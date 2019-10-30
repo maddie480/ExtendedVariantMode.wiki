@@ -19,7 +19,7 @@ This mod currently has **30 variants** + **8 customization options**.
 
 ### Stuff that should get added soon
 
-Those were picked at random from the second list when I finished version 0.9.0.
+Those were picked at random from the "Stuff that might be added" list when I finished version 0.9.0.
 
 - **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
