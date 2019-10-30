@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **27 variants** + **8 customization options**.
+This mod currently has **30 variants** + **8 customization options**.
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -14,25 +14,21 @@ This mod currently has **27 variants** + **8 customization options**.
 ## Enhancement Requests
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
-- **Unhook all methods when Extended Variants is completely disabled**. This would be way more cleaner, as there would not be hooks that do nothing scattered all around Celeste. This also implies hooking all methods automatically again if playing a level using the Extended Variants Trigger. _Done on master_
 
 ## New Variant Requests
 
 ### Stuff that should get added soon
 
-- **All Strawberries are Goldens**: they won't collect until the end of the level, and will send you back to the **first strawberry you collected** if you die. They will still look like normal berries. _Implemented on master_
-- **Bloom Level**: like Room Lighting except for bloom. _Implemented on master_
-- **Don't Refill Dash on Ground**: does pretty much the same thing as what happens in Core, also affects things like dashing out of a dream block. _Implemented on master_
+Those were picked at random from the second list when I finished version 0.9.0.
 
-**All of this has been implemented: Release coming soon!**
+- **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
+- **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
+- **Integrate Super Hot Mod**: I'll check if it is possible or not to randomize Super Hot as if it was a variant. If it is indeed possible, it will be made available to the trigger as well. ~~A little bit by accident.~~
 
 ### Stuff that might be added
 
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 - **Customize Refills**: make all refills add 2 dashes, or make them only refill dashes or stamina.
-- **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
-- **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
-- **Integrate Super Hot Mod**: I still don't know if I should just make this a plug-in to the randomizer, or fully integrate the code into Extended Variants, since thefox was OK with that.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Press to Hold Item**: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
