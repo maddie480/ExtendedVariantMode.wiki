@@ -14,7 +14,7 @@ This mod currently has **27 variants** + **8 customization options**.
 ## Enhancement Requests
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
-- **Unhook all methods when Extended Variants is completely disabled**. This would be way more cleaner, as there would not be hooks that do nothing scattered all around Celeste. This also implies hooking all methods automatically again if playing a level using the Extended Variants Trigger.
+- **Unhook all methods when Extended Variants is completely disabled**. This would be way more cleaner, as there would not be hooks that do nothing scattered all around Celeste. This also implies hooking all methods automatically again if playing a level using the Extended Variants Trigger. _Done on master_
 
 ## New Variant Requests
 
