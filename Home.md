@@ -27,11 +27,15 @@ Those were picked at random from the "Stuff that might be added" list when I fin
 
 ### Stuff that might be added
 
+- **Even more bloom**: Apparently some people didn't get enough bloom. :thinking:
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 - **Customize Refills**: make all refills add 2 dashes, or make them only refill dashes or stamina.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
-- **Press to Hold Item**: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
+- Some fine tuning of gameplay mechanics:
+  - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
+  - Prevent Madeline from climbing to the surface if she reaches the top of a wall
+  - Prevent Madeline from being pushed up when reaching the top of the water
 
 ### Stuff that is unlikely to happen
 
@@ -43,6 +47,7 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
 - **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
 - **Falling Damage**: stun or kill the player if they fall from too high.
-- **Modify Music**: just replace the music with any other you want from the game.
+- **Modify Music** / **Modify Background**: just replace the music/background with any other you want from the game.
 - Input-related Troll Variants: **Kill player if they press 3 directions at once**, **Input lag** and **Mix Controls**... I just feel it's not worth messing with the input code.
 - **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
+- **All Strawberries are Moon Berries**: that would have minimal impact on the game, except for free achievement unlocks and spoilers...?
