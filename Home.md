@@ -10,6 +10,7 @@ This mod currently has **31 variants** + **8 customization options**.
 
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
+- **Wind Everywhere adds a snow effect to indicate wind, even if the stardust effect is also in the room and does the job perfectly**. This is due to this variant having been developed before Farewell came out.
 
 ## Enhancement Requests
 
