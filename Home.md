@@ -8,6 +8,7 @@ This mod currently has **30 variants** + **8 customization options**.
 
 ## Known Issues
 
+- **Bumpers, puffer fish, etc. refill your dashes even if Don't Refill Dash on Ground is enabled**. They are not supposed to, since it doesn't happen if they are placed in Core. Weird issues happen if I try to modify this behavior though... I'm investigating.
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 
