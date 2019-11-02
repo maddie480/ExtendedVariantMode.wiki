@@ -19,8 +19,6 @@ This mod currently has **31 variants** + **8 customization options**.
 
 ### Stuff that should get added soon
 
-Those were picked at random from the "Stuff that might be added" list when I finished version 0.9.0.
-
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
