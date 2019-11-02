@@ -2,13 +2,12 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **30 variants** + **8 customization options**.
+This mod currently has **31 variants** + **8 customization options**.
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
 ## Known Issues
 
-- **Bumpers, puffer fish, etc. refill your dashes even if Don't Refill Dash on Ground is enabled**. They are not supposed to, since it doesn't happen if they are placed in Core. _Fixed on master_
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 
@@ -22,16 +21,15 @@ This mod currently has **30 variants** + **8 customization options**.
 
 Those were picked at random from the "Stuff that might be added" list when I finished version 0.9.0.
 
-- **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. _Implemented on master_
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
+- **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
+- **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 
 ### Stuff that might be added
 
 - **Even more bloom**: Apparently some people didn't get enough bloom. :thinking:
-- **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 - **Customize Refills**: make all refills add 2 dashes, or make them only refill dashes or stamina.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
-- **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
