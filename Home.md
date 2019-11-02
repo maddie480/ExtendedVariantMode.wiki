@@ -24,7 +24,6 @@ Those were picked at random from the "Stuff that might be added" list when I fin
 
 - **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. _Implemented on master_
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
-- **Integrate Super Hot Mod**: I'll check if it is possible or not to randomize Super Hot as if it was a variant. If it is indeed possible, it will be made available to the trigger as well. ~~A little bit by accident.~~
 
 ### Stuff that might be added
 
@@ -53,3 +52,4 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
 - **All Strawberries are Moon Berries**: that would have minimal impact on the game, except for free achievement unlocks and spoilers...?
 - **time -1**: it's definitely fun, but definitely too game-breaking.
+- **Integrate Super Hot Mod**: since Super Hot Mod now has a toggle, you can just grab it independently [on GameBanana](https://gamebanana.com/gamefiles/7936). The interest of integrating it into Extended Variants seems pretty limited (except if you want it randomized maybe). If you think otherwise, tell me!
