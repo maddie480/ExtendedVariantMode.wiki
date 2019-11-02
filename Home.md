@@ -22,7 +22,7 @@ This mod currently has **30 variants** + **8 customization options**.
 
 Those were picked at random from the "Stuff that might be added" list when I finished version 0.9.0.
 
-- **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. ~~Might or might not include time -1.~~
+- **Extended Game Speed**: like the vanilla variant but with the standard multiplier scale from 0x to 100x. _Implemented on master_
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Integrate Super Hot Mod**: I'll check if it is possible or not to randomize Super Hot as if it was a variant. If it is indeed possible, it will be made available to the trigger as well. ~~A little bit by accident.~~
 
@@ -52,3 +52,4 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - Input-related Troll Variants: **Kill player if they press 3 directions at once**, **Input lag** and **Mix Controls**... I just feel it's not worth messing with the input code.
 - **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
 - **All Strawberries are Moon Berries**: that would have minimal impact on the game, except for free achievement unlocks and spoilers...?
+- **time -1**: it's definitely fun, but definitely too game-breaking.
