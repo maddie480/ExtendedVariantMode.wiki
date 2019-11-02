@@ -13,6 +13,8 @@ This mod currently has **31 variants** + **8 customization options**.
 
 ## Enhancement Requests
 
+- **Be able to turn on the master switch for Extended Variants from in-game**. I want to be sure that won't make the game unstable though, as (un)hooking Extended Variants is quite a heavy process.
+- **Stop resetting the options when disabling Extended Variants**. That was necessary before 0.9.0 because "disabling" was actually "resetting everything to default", but now that the hooks actually get removed, this shouldn't be necessary anymore.
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 
 ## New Variant Requests
@@ -28,6 +30,7 @@ This mod currently has **31 variants** + **8 customization options**.
 - **Even more bloom**: Apparently some people didn't get enough bloom. :thinking:
 - **Customize Refills**: make all refills add 2 dashes, or make them only refill dashes or stamina.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
+- **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
