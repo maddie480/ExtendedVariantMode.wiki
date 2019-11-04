@@ -24,13 +24,13 @@ This mod currently has **31 variants** + **8 customization options**.
 ### Stuff that should get added soon
 
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
-- **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
+- **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 
 ### Stuff that might be added
 
 - **Even more bloom**: Apparently some people didn't get enough bloom. More bloom would require mode modding though :thinking:
-- **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
+- **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
 - Some fine tuning of gameplay mechanics:
