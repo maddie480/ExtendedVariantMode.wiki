@@ -14,8 +14,8 @@ This mod currently has **31 variants** + **8 customization options**.
 
 ## Enhancement Requests
 
-- **Be able to turn on the master switch for Extended Variants from in-game**. I want to be sure that won't make the game unstable though, as (un)hooking Extended Variants is quite a heavy process.
-- **Stop resetting the options when disabling Extended Variants**. That was necessary before 0.9.0 because "disabling" was actually "resetting everything to default", but now that the hooks actually get removed, this shouldn't be necessary anymore.
+- **Be able to turn on the master switch for Extended Variants from in-game**. I want to be sure that won't make the game unstable though, as (un)hooking Extended Variants is quite a heavy process. _Implemented on master_
+- **Stop resetting the options when disabling Extended Variants**. That was necessary before 0.9.0 because "disabling" was actually "resetting everything to default", but now that the hooks actually get removed, this shouldn't be necessary anymore. _Implemented on master_
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Don't apply Game Speed to menus**. The menu gets borderline unusable at high speeds.
 
