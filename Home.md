@@ -10,15 +10,11 @@ This mod currently has **31 variants** + **8 customization options**.
 
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
-- **Wind Everywhere adds a snow effect to indicate wind, even if the stardust effect is also in the room and does the job perfectly**. This is due to this variant having been developed before Farewell came out. _Fixed on master_
 - **Wind Everywhere doesn't get disabled right away when Extended Variants are disabled**. Added wind only goes away when you die or go to the next screen, so this is not a major issue.
 
 ## Enhancement Requests
 
-- **Be able to turn on the master switch for Extended Variants from in-game**. I want to be sure that won't make the game unstable though, as (un)hooking Extended Variants is quite a heavy process. _Implemented on master_
-- **Stop resetting the options when disabling Extended Variants**. That was necessary before 0.9.0 because "disabling" was actually "resetting everything to default", but now that the hooks actually get removed, this shouldn't be necessary anymore. _Implemented on master_
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
-- **Don't apply Game Speed to menus**. The menu gets borderline unusable at high speeds. _Fixed on master_
 
 ## New Variant Requests
 
