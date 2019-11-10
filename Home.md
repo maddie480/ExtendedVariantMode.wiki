@@ -15,6 +15,7 @@ This mod currently has **31 variants** + **8 customization options**.
 ## Enhancement Requests
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
+- **Add an option for delay between Badeline chasers**, like there already is one with the delay between the player and the first chaser.
 
 ## New Variant Requests
 
