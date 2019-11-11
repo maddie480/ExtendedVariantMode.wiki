@@ -24,6 +24,7 @@ This mod currently has **31 variants** + **8 customization options**.
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
+- **Visual Effects**: for example, reproduce the sepia tone you get from the "void" room in Mirror Temple. (Might rename the variant once I know how this is made technically.)
 
 ### Stuff that might be added
 
@@ -35,6 +36,7 @@ This mod currently has **31 variants** + **8 customization options**.
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
   - Prevent Madeline from being pushed up when reaching the top of the water
+  - Tweak the delay on the ground before a strawberry is collected
 
 ### Stuff that is unlikely to happen
 
@@ -46,9 +48,10 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
 - **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
 - **Falling Damage**: stun or kill the player if they fall from too high.
-- **Modify Music** / **Modify Background**: just replace the music/background with any other you want from the game.
+- **Modify Music** / **Modify Background**: just replace the music/background with any other you want from the game. For the music, the Jukebox from [Vanilla Tweaks](https://gamebanana.com/gamefiles/10301) should have you covered.
 - Input-related Troll Variants: **Kill player if they press 3 directions at once**, **Input lag** and **Mix Controls**... I just feel it's not worth messing with the input code.
 - **Spawn Random Stuff**: add random garbage to the level. Not a fan of the idea :thinking:
 - **All Strawberries are Moon Berries**: that would have minimal impact on the game, except for free achievement unlocks and spoilers...?
 - **time -1**: it's definitely fun, but definitely too game-breaking.
 - **Integrate Super Hot Mod**: since Super Hot Mod now has a toggle, you can just grab it independently [on GameBanana](https://gamebanana.com/gamefiles/7936). The interest of integrating it into Extended Variants seems pretty limited (except if you want it randomized maybe). If you think otherwise, tell me!
+- **Pause Speedrun Timer on Pause Menu**: this doesn't fit in Extended Variants.
