@@ -28,7 +28,6 @@ This mod currently has **31 variants** + **8 customization options**.
 
 ### Stuff that might be added
 
-- **Even more bloom**: Apparently some people didn't get enough bloom. More bloom would require mode modding though :thinking:
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
