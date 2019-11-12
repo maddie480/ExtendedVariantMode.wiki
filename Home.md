@@ -22,15 +22,15 @@ This mod currently has **31 variants** + **8 customization options**.
 ### Stuff that should get added soon
 
 - **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
-- **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
+- **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 - **Visual Effects**: for example, reproduce the sepia tone you get from the "void" room in Mirror Temple. (Might rename the variant once I know how this is made technically.)
 
 ### Stuff that might be added
 
+- **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
-- **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
 - **Steam Walls Everywhere**: if you got [Factory Helper](https://gamebanana.com/gamefiles/10260) at hand, spawn steam walls from it everywhere. (May be cancelled if this turns out to break too many rooms.)
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
