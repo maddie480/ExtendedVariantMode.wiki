@@ -16,6 +16,7 @@ This mod currently has **31 variants** + **8 customization options**.
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Add an option for delay between Badeline chasers**, like there already is one with the delay between the player and the first chaser.
+- **Hide options when extended variants are disabled instead of greying everything out**. That would save an awful lot of space.
 
 ## New Variant Requests
 
@@ -42,6 +43,7 @@ This mod currently has **31 variants** + **8 customization options**.
 
 I'm not very motivated to do those at the moment, but please tell me if you want those to happen.
 
+- **Trigger Spikes Everywhere**: I put that here because trigger spikes are entities I would have to cover all FG tiles with. Sounds bad. :confused: 
 - **Inverse Gravity** (aka "Flip Level" since this is the same if you combine it with Upside Down): this would be pain incarnate to do. I would have to tell the game to make Madeline walk on the ceiling, jump down, fall up, die if they fall off the screen by the top, etc. Plus, that would make quite a few levels unplayable. Might come out as a helper if I get bored enough to attempt it?
 - **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
 - **Inverse Light Sources**: make light sources cast darkness instead. Would only have minimal impact on the game.
