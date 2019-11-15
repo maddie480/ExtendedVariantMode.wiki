@@ -33,7 +33,7 @@ This mod currently has **31 variants** + **8 customization options**.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Steam Walls Everywhere**: if you got [Factory Helper](https://gamebanana.com/gamefiles/10260) at hand, spawn steam walls from it everywhere. (May be cancelled if this turns out to break too many rooms.)
-- **Rising Lava Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
+- **Rising Lava / Falling Ice Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
