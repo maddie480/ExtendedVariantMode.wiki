@@ -16,6 +16,11 @@ This mod currently has **33 variants** + **10 customization options**.
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Add an option for delay between Badeline chasers**, like there already is one with the delay between the player and the first chaser.
+- **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
+- **Allow for Badeline bosses with multiple nodes**. The extra nodes would be random I think.
+- **Allow for more dashes**. Up to 10 maybe?
+- **Multiple Badeline bosses and Oshiros at once**. Because why not?
+- **Rearrange the Mod Options menu**. Separate it into multiple screens, make them in their own subscreen, or something.
 
 ## New Variant Requests
 
