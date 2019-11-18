@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **31 variants** + **8 customization options**.
+This mod currently has **33 variants** + **10 customization options**.
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -16,15 +16,11 @@ This mod currently has **31 variants** + **8 customization options**.
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Add an option for delay between Badeline chasers**, like there already is one with the delay between the player and the first chaser.
-- **Hide options when extended variants are disabled instead of greying everything out**. That would save an awful lot of space.
-- **If gravity is set to 0, allow grabbing walls while going up**. This is currently impossible.
 
 ## New Variant Requests
 
 ### Stuff that should get added soon
 
-- **Badeline Bosses Everywhere**: also with customizable attack patterns, because why not.
-- **Everything is Underwater**: All of Celeste is submerged and uses underwater physics.
 - **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
 - **Visual Effects**: for example, reproduce the sepia tone you get from the "void" room in Mirror Temple. (Might rename the variant once I know how this is made technically.)
 
