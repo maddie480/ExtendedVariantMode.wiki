@@ -37,6 +37,8 @@ This mod currently has **33 variants** + **10 customization options**.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Steam Walls Everywhere**: if you got [Factory Helper](https://gamebanana.com/gamefiles/10260) at hand, spawn steam walls from it everywhere. (May be cancelled if this turns out to break too many rooms.)
 - **Rising Lava / Falling Ice Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
+- **Permanent Feather**: force the player to stay in the feather state forever. And find a way to keep the game playable. :thinking: 
+- **Refill Dash on Grab**
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
@@ -49,7 +51,6 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 
 - **Trigger Spikes Everywhere**: I put that here because trigger spikes are entities I would have to cover all FG tiles with. Sounds bad. :confused: 
 - **Inverse Gravity** (aka "Flip Level" since this is the same if you combine it with Upside Down): this would be pain incarnate to do. I would have to tell the game to make Madeline walk on the ceiling, jump down, fall up, die if they fall off the screen by the top, etc. Plus, that would make quite a few levels unplayable. Might come out as a helper if I get bored enough to attempt it?
-- **Permanent Feather**: force the player to stay in the feather state forever. This might be a little bit too game-breaking though...
 - **Inverse Light Sources**: make light sources cast darkness instead. Would only have minimal impact on the game.
 - **Click to Teleport**: this doesn't really belong in Extended Variants in my opinion :confused: ~~And this sounds like pain to do.~~
 - **Madeline size**: just make her bigger or smaller. Doing this while making sure not to softlock the game in the process could be painful though.
