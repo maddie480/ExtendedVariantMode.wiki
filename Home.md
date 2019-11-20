@@ -39,6 +39,7 @@ This mod currently has **33 variants** + **10 customization options**.
 - **Rising Lava / Falling Ice Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
 - **Permanent Feather**: force the player to stay in the feather state forever. And find a way to keep the game playable. :thinking: 
 - **Refill Dash on Grab**
+- **More stuff around invisibility**: being invisible at all times, stop emitting a light source, or even make the level invisible...?
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
