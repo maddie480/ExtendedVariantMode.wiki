@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **33 variants** + **10 customization options**.
+This mod currently has **34 variants** + **10 customization options**.
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -26,8 +26,7 @@ This mod currently has **33 variants** + **10 customization options**.
 
 ### Stuff that should get added soon
 
-- **Broken Colors**: Just break the game's colors somehow. Much like what came up by accident in the modding community: ![image](https://cdn.discordapp.com/attachments/429775260108324865/623893784937103412/unknown.png)
-- **Visual Effects**: for example, reproduce the sepia tone you get from the "void" room in Mirror Temple. (Might rename the variant once I know how this is made technically.)
+_This list will be fed soon. Expect me to work on extended variants again by Nov 27._
 
 ### Stuff that might be added
 
