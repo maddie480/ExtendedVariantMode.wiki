@@ -21,6 +21,7 @@ This mod currently has **34 variants** + **10 customization options**.
 - **Allow for more dashes**. Up to 10 maybe?
 - **Multiple Badeline bosses and Oshiros at once**. Because why not?
 - **Rearrange the Mod Options menu**. Separate it into multiple screens, make them in their own subscreen, or something.
+- **Add an option to turn on or off all variants in the randomizer options**.
 
 ## New Variant Requests
 
