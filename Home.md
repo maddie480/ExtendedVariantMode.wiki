@@ -11,7 +11,7 @@ This mod currently has **34 variants** + **10 customization options**.
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 - **Wind Everywhere doesn't get disabled right away when Extended Variants are disabled**. Added wind only goes away when you die or go to the next screen, so this is not a major issue.
-- **Snowballs Everywhere can cause softlocks with low delay settings**. Will fix that by ignoring the custom delay while the player is spawning.
+- **Snowballs Everywhere can cause softlocks with low delay settings**. Will fix that by making sure the first snowball has enough delay to prevent this. _Fixed on master_
 
 ## Enhancement Requests
 
