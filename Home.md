@@ -28,7 +28,7 @@ This mod currently has **34 variants** + **10 customization options**.
 
 ### Stuff that should get added soon
 
-_This list will be fed soon. Expect me to work on extended variants again by Nov 27._
+_This list will be fed soon. I'm currently working on the Enhancement Requests list._
 
 ### Stuff that might be added
 
