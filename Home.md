@@ -18,7 +18,7 @@ This mod currently has **35 variants** + **11 customization options**.
 - **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
 - **Allow for Badeline bosses with multiple nodes**. The extra nodes would be random I think.
 - **Allow for more dashes**. Up to 10 maybe?
-- **Multiple Badeline bosses and Oshiros at once**. Because why not?
+- **Multiple Badeline bosses at once**. Because why not?
 - **Rearrange the Mod Options menu**. Separate it into multiple screens, make them in their own subscreen, or something.
 - **Add an option to turn on or off all variants in the randomizer options**.
 
