@@ -31,6 +31,7 @@ _This list will be fed soon. I'm currently working on the Enhancement Requests l
 ### Stuff that might be added
 
 - **Death Limit**: if you die too much on a level, you'll have to start over! Kinda like golden berries but a bit more forgiving I guess.
+- **Visual Effects**: add more stuff than color grades (glitch/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
