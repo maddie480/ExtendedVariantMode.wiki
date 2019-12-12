@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **35 variants** + **15 customization options**.
+This mod currently has **37 variants** + **15 customization options**.
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
