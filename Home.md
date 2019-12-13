@@ -12,6 +12,7 @@ This mod currently has **37 variants** + **15 customization options**.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 - **Wind Everywhere doesn't get disabled right away when Extended Variants are disabled**. Added wind only goes away when you die or go to the next screen, so this is not a major issue.
 - **Hitting a Badeline boss makes all beams / fireballs from other bosses go away**. That's a vanilla issue, since it was not designed for having multiple bosses at a time.
+- **Some new variants are likely to be written in a weird way in the text file** that can be enabled in Randomizer Options. Who uses that anyway...?
 
 ## Enhancement Requests
 
