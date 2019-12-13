@@ -11,11 +11,13 @@ This mod currently has **37 variants** + **15 customization options**.
 - **Upside Down does not flip UI things upside-down** (like speech bubbles or tutorials). Doing so is not a simple task though.
 - **Madeline is extra-squished when Force Duck on Ground is enabled**. Possibly not a bug, but I might look up an explanation for this.
 - **Wind Everywhere doesn't get disabled right away when Extended Variants are disabled**. Added wind only goes away when you die or go to the next screen, so this is not a major issue.
+- **Hitting a Badeline boss makes all beams / fireballs from other bosses go away**. That's a vanilla issue, since it was not designed for having multiple bosses at a time.
 
 ## Enhancement Requests
 
 - **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
+- **Add reverse Oshiros everywhere**. DJ Map Helper has reverse Oshiros, so using them should be possible, using DJ Map Helper as an optional dependency.
 - **Allow for more dashes**. Up to 10 maybe?
 - **Add an option to disable Badeline bosses slowdown effects**. Much like the Seeker and Oshiro slowdown options.
 - **Rearrange the Mod Options menu**. Separate it into multiple screens, make them in their own subscreen, or something.
@@ -23,12 +25,9 @@ This mod currently has **37 variants** + **15 customization options**.
 
 ## New Variant Requests
 
-### Stuff that should get added soon
+### Ideas list (in no particular order)
 
-_This list will be fed soon. I'm currently working on the Enhancement Requests list._
-
-### Stuff that might be added
-
+* **Explode Launch Speed**: put a multiplier on the speed bumpers / puffer fish / respawning seekers give you. Might come with an option to **disable or force the speed boost** you get by holding away from them. 
 - **Death Limit**: if you die too much on a level, you'll have to start over! Kinda like golden berries but a bit more forgiving I guess.
 - **Visual Effects**: add more stuff than color grades (glitch/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
@@ -40,6 +39,8 @@ _This list will be fed soon. I'm currently working on the Enhancement Requests l
 - **Refill Dash on Grab**
 - **More stuff around invisibility**: being invisible at all times, stop emitting a light source, or even make the level invisible...?
 - **Permanent Jellyfish**: Always have Madeline holding a jellyfish.
+- **Noclip**: When using Everything is Underwater, also allow Madeline to go through walls.
+- **Disable momentum when jumping from a moving platform**, as a troll variant.
 - Some fine tuning of gameplay mechanics:
   - Press to Hold Item: Hold jellyfish or Theo by pressing Grab instead of holding it. Release them by pressing Grab again.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
