@@ -47,6 +47,7 @@ This mod currently has **37 variants** + **15 customization options**.
   - Prevent Madeline from climbing to the surface if she reaches the top of a wall
   - Prevent Madeline from being pushed up when reaching the top of the water
   - Tweak the delay on the ground before a strawberry is collected
+- **Multiple Madelines**: Putting that there because I'm curious of how the game would handle this.
 
 ### Stuff that is unlikely to happen
 
