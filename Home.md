@@ -65,3 +65,4 @@ I'm not very motivated to do those at the moment, but please tell me if you want
 - **time -1**: it's definitely fun, but definitely too game-breaking.
 - **Integrate Super Hot Mod**: since Super Hot Mod now has a toggle, you can just grab it independently [on GameBanana](https://gamebanana.com/gamefiles/7936). The interest of integrating it into Extended Variants seems pretty limited (except if you want it randomized maybe). If you think otherwise, tell me!
 - **Pause Speedrun Timer on Pause Menu**: this doesn't fit in Extended Variants.
+- **Play as Seeker**: it sounds like it would be a lot of work to make that actually fun. In vanilla, the player seeker can only dash around and go kill Madeline. Everything else would need more coding. :thinking: 
