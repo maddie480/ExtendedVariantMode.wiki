@@ -36,7 +36,7 @@ This mod currently has **37 variants** + **15 customization options** (not count
 - **Rising Lava / Falling Ice Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
 - **Permanent Feather**: force the player to stay in the feather state forever. And find a way to keep the game playable. :thinking: 
 - **Refill Dash on Grab**
-- **More stuff around invisibility**: being invisible at all times, stop emitting a light source, or even make the level invisible...?
+- **More stuff around invisibility**: being invisible at all times, stop emitting a light source, or even make the level invisible or stuff around Madeline invisible...?
 - **Permanent Jellyfish**: Always have Madeline holding a jellyfish.
 - **Noclip**: When using Everything is Underwater, also allow Madeline to go through walls.
 - **Disable momentum when jumping from a moving platform**, as a troll variant.
