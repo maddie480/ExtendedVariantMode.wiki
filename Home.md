@@ -47,6 +47,7 @@ This mod currently has **37 variants** + **15 customization options** (not count
   - Tweak the delay on the ground before a strawberry is collected
 - **Multiple Madelines**: Putting that there because I'm curious of how the game would handle this.
 - **Protection Shield**: Allow Madeline to take one hit before killing her (kinda like Mario after taking a mushroom).
+- **Invert left & right controls**: Go right by pressing Left.
 
 ### Stuff that is unlikely to happen
 
