@@ -27,7 +27,7 @@ This mod currently has **37 variants** + **15 customization options** (not count
 ### Ideas list (in no particular order)
 
 - **Explode Launch Speed**: put a multiplier on the speed bumpers / puffer fish / respawning seekers give you. Might come with an option to **disable or force the speed boost** you get by holding away from them. 
-- **Death Limit**: if you die too much on a level, you'll have to start over! Kinda like golden berries but a bit more forgiving I guess.
+- **Death Limit**: if you die too much on a level, you'll have to start over (from the start or from the last checkpoint)! Kinda like golden berries but a bit more forgiving I guess.
 - **Visual Effects**: add more stuff than color grades (glitch/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
