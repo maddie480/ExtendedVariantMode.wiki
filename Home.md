@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **37 variants** + **15 customization options** (not counting randomizer options and option menu options).
+This mod currently has **40 variants** + **16 customization options** (not counting randomizer options and option menu options).
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -26,14 +26,12 @@ This mod currently has **37 variants** + **15 customization options** (not count
 
 ### Ideas list (in no particular order)
 
-- **Explode Launch Speed**: put a multiplier on the speed bumpers / puffer fish / respawning seekers give you. Might come with an option to **disable or force the speed boost** you get by holding away from them. 
 - **Death Limit**: if you die too much on a level, you'll have to start over (from the start or from the last checkpoint)! Kinda like golden berries but a bit more forgiving I guess.
 - **Visual Effects**: add more stuff than color grades (glitch/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
 - **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Steam Walls Everywhere**: if you got [Factory Helper](https://gamebanana.com/gamefiles/10260) at hand, spawn steam walls from it everywhere. (May be cancelled if this turns out to break too many rooms.)
-- **Rising Lava / Falling Ice Everywhere**: if I could find some way to make that not too game-breaking, that sounds kinda cool actually!
 - **Permanent Feather**: force the player to stay in the feather state forever. And find a way to keep the game playable. :thinking: 
 - **Refill Dash on Grab**
 - **More stuff around invisibility**: being invisible at all times, stop emitting a light source, or even make the level invisible or stuff around Madeline invisible...?
@@ -47,7 +45,6 @@ This mod currently has **37 variants** + **15 customization options** (not count
   - Tweak the delay on the ground before a strawberry is collected
 - **Multiple Madelines**: Putting that there because I'm curious of how the game would handle this.
 - **Protection Shield**: Allow Madeline to take one hit before killing her (kinda like Mario after taking a mushroom).
-- **Invert left & right controls**: Go right by pressing Left.
 
 ### Stuff that is unlikely to happen
 
