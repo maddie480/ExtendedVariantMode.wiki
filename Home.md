@@ -15,7 +15,6 @@ This mod currently has **40 variants** + **16 customization options** (not count
 
 ## Enhancement Requests
 
-- **Add UI icons to indicate which variants are enabled**. I can't do art though, so what I did to make up for it is the "Output active variants to file" option. Contributions are welcome if anyone is motivated for it!
 - **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
 - **Add reverse Oshiros everywhere**. DJ Map Helper has reverse Oshiros, so using them should be possible, using DJ Map Helper as an optional dependency.
 - **Allow for more dashes**. Up to 10 maybe?
