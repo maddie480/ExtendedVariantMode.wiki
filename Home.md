@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **40 variants** + **16 customization options** (not counting randomizer options and option menu options).
+This mod currently has **40 variants** + **17 customization options** (not counting randomizer options and option menu options).
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -16,8 +16,6 @@ This mod currently has **40 variants** + **16 customization options** (not count
 ## Enhancement Requests
 
 - **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
-- **Add reverse Oshiros everywhere**. DJ Map Helper has reverse Oshiros, so using them should be possible, using DJ Map Helper as an optional dependency.
-- **Allow for more dashes**. Up to 10 maybe?
 - **Add an option to disable Badeline bosses slowdown effects**. Much like the Seeker and Oshiro slowdown options.
 - **Add an option to turn on or off all variants in the randomizer options**.
 
