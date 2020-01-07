@@ -2,7 +2,7 @@
 
 I received a _lot_ of ideas for Extended Variants. Here is a page gathering everything I got to work with right now. If you want to suggest something, or you found a bug, ping me (max480#4596) on Discord!
 
-This mod currently has **40 variants** + **17 customization options** (not counting randomizer options and option menu options).
+This mod currently has **42 variants** + **17 customization options** (not counting randomizer options and option menu options).
 
 ("Fixed/implemented on master" means this is already fixed/working in code, and this will ship in the next GameBanana release.)
 
@@ -24,10 +24,9 @@ This mod currently has **40 variants** + **17 customization options** (not count
 ### Ideas list (in no particular order)
 
 - **Death Limit**: if you die too much on a level, you'll have to start over (from the start or from the last checkpoint)! Kinda like golden berries but a bit more forgiving I guess.
-- **Visual Effects**: add more stuff than color grades (glitch/anxiety effects and so on?)
+- **Visual Effects**: add more stuff than color grades (~~glitch~~/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
 - **Always Highest Jump Height**: No matter how long you press the Jump button, you get the max jump height.
-- **Springs Everywhere**: Each time Madeline touches a wall, she bounces like if she touched a spring.
 - **Steam Walls Everywhere**: if you got [Factory Helper](https://gamebanana.com/gamefiles/10260) at hand, spawn steam walls from it everywhere. (May be cancelled if this turns out to break too many rooms.)
 - **Permanent Feather**: force the player to stay in the feather state forever. And find a way to keep the game playable. :thinking: 
 - **Refill Dash on Grab**
