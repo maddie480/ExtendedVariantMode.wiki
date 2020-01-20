@@ -23,6 +23,7 @@ This mod currently has **42 variants** + **17 customization options** (not count
 
 ### Ideas list (in no particular order)
 
+- **All Strawberries are Winged**
 - **Death Limit**: if you die too much on a level, you'll have to start over (from the start or from the last checkpoint)! Kinda like golden berries but a bit more forgiving I guess.
 - **Visual Effects**: add more stuff than color grades (~~glitch~~/anxiety effects and so on?)
 - **Customize Refills**: customize the number of dashes they give (separately for 1- and 2-dash refills), and (maybe) make them only refill dashes or stamina.
