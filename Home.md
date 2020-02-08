@@ -19,6 +19,7 @@ This mod currently has **42 variants** + **17 customization options** (not count
 - **Add more hair colors for 3 to 5 dashes**. Totally like [More Dasheline](https://gamebanana.com/gamefiles/10097) does actually. Except without More Dasheline installed.
 - **Add an option to disable Badeline bosses slowdown effects**. Much like the Seeker and Oshiro slowdown options.
 - **Add an option to turn on or off all variants in the randomizer options**.
+- **Be able to choose if extra jumps are refilled on ground or not**.
 
 ## New Variant Requests
 
