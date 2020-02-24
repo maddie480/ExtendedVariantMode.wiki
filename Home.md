@@ -25,6 +25,7 @@ This mod currently has **42 variants** + **17 customization options** (not count
 
 ### Ideas list (in no particular order)
 
+- **Superdash Curve Multiplier**: alter your ability to curve your dashes when Super Dashing is enabled.
 - **All Strawberries are Winged**
 - **Death Limit**: if you die too much on a level, you'll have to start over (from the start or from the last checkpoint)! Kinda like golden berries but a bit more forgiving I guess.
 - **Visual Effects**: add more stuff than color grades (~~glitch~~/anxiety effects and so on?) for example, trigger the moon glitch effects at random intervals or when jumping/dashing.
