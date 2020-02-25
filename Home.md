@@ -46,6 +46,7 @@ This mod currently has **42 variants** + **17 customization options** (not count
 - **Multiple Madelines**: Putting that there because I'm curious of how the game would handle this.
 - **Protection Shield**: Allow Madeline to take one hit before killing her (kinda like Mario after taking a mushroom).
 - **Music Effects**: change the speed or the pitch of the music to possible extents.
+- A small tweak for "teleport mode" (100x dash speed): instead of having Madeline move horizontally then vertically, have her follow a straight line.
 
 ### Stuff that is unlikely to happen
 
